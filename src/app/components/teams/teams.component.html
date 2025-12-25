@@ -1,0 +1,21 @@
+<div class="hero overlay" style="background-image: url('images/bg_3.jpg');">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-9 mx-auto text-center">
+        <h1 class="text-white">All Teams</h1>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-lg-12">
+  <div class="tab-content" id="myTabContent">
+    <div class="tab-pane fade show active single-member" id="Special" role="tabpanel" aria-labelledby="Special-tab">
+      <div class="row">
+        <div class="col-sm-12 col-lg-6" *ngFor="let c of teamsTab">
+          <app-result [obj]="c"></app-result>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

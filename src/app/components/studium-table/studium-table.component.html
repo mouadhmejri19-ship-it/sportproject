@@ -1,0 +1,24 @@
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">id</th>
+      <th scope="col">name</th>
+      <th scope="col">capacity</th>
+      <th scope="col">country</th>
+      <th scope="col">Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let m of stadesTab">
+      <th scope="row">{{m._id}}</th>
+      <td>{{m.name}}</td>
+      <td>{{m.capacity}}</td>
+      <td>{{m.country}}</td>
+      <td>
+        <button class="btn btn-info mr-2" (click)="goToInfo(m._id)">Info</button>
+        <button class="btn btn-warning mr-2" (click)="goToEdit(m._id)" >Edit</button>
+        <button class="btn btn-danger" (click)="deleteStade(m._id)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
